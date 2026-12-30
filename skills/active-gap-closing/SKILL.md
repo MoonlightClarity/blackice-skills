@@ -11,7 +11,7 @@ metadata:
   category: analysis
   source_repo: https://github.com/MoonlightClarity/BLACKICE
   blackice_version: "3.0.28"
-  blackice_commit: "c60a27feb4d1058a04bd9f6910d5212311bd233f"
+  blackice_commit: "0b0b5ddbb2faa7cfaeb861c5c0e7365dbf3ba710"
   source_id: "library-active-gap-closing"
   source_revision: "active-gap-closing-20261228"
 ---
@@ -64,4 +64,4 @@ During due diligence, a key operational metric is missing from public summaries 
 
 ---
 
-*Originated in [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) v3.0.28 (`c60a27feb4d1`, Apache-2.0).*
+*Originated in [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) v3.0.28 (`0b0b5ddbb2fa`, Apache-2.0).*

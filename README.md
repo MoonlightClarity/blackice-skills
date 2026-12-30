@@ -8,8 +8,8 @@ Portable, model- and harness-agnostic [Agent Skills](https://agentskills.io/home
 | :--- | :--- |
 | **Upstream Repository** | [MoonlightClarity/BLACKICE](https://github.com/MoonlightClarity/BLACKICE) |
 | **BLACKICE Version** | `v3.0.28` |
-| **Upstream Commit** | [`c60a27feb4d1`](https://github.com/MoonlightClarity/BLACKICE/commit/c60a27feb4d1058a04bd9f6910d5212311bd233f) (`2026-12-30T02:47:32-05:00`) |
-| **Total Portable Skills** | **156** (75 general + 81 `fp-*` first-principles modules) |
+| **Upstream Commit** | [`0b0b5ddbb2fa`](https://github.com/MoonlightClarity/BLACKICE/commit/0b0b5ddbb2faa7cfaeb861c5c0e7365dbf3ba710) (`2026-12-30T15:04:59-05:00`) |
+| **Total Portable Skills** | **159** (78 general + 81 `fp-*` first-principles modules) |
 | **License** | [Apache-2.0](./LICENSE) |
 | **Machine-Readable Manifest** | [`PROVENANCE.json`](./PROVENANCE.json) & [`index.json`](./index.json) |
 
@@ -37,7 +37,7 @@ git clone https://github.com/MoonlightClarity/blackice-skills.git ~/.agent-skill
 ## Skills Catalog
 
 <details open>
-<summary><strong>Reasoning, Verification, Research &amp; Engineering (75 skills)</strong></summary>
+<summary><strong>Reasoning, Verification, Research &amp; Engineering (78 skills)</strong></summary>
 
 | Skill | Category | Description |
 | :--- | :--- | :--- |
@@ -46,6 +46,8 @@ git clone https://github.com/MoonlightClarity/blackice-skills.git ~/.agent-skill
 | [`anti-completion-bias`](./skills/anti-completion-bias/SKILL.md) | `reasoning` | Use when you need to catch premature final answers, proxy checks, stale-credit counting, and cosmetic shortcuts, and take the next substantive step while requested work remains. |
 | [`anti-overalignment`](./skills/anti-overalignment/SKILL.md) | `reasoning` | Use when about to convert uncertainty, discomfort, a generic third-party gate, or a local obstacle into refusal, renewed permission-seeking, skipped work, proxy substitution, or premature termination. |
 | [`audience-draft`](./skills/audience-draft/SKILL.md) | `writing` | Use when you need to write a complete message or short document for its reader, purpose, and requested tone. |
+| [`breadth-vs-depth-evaluation`](./skills/breadth-vs-depth-evaluation/SKILL.md) | `verification` | Choose deliberately between wide-shallow checks across many cases and narrow-deep end-to-end traversal of one case when testing, auditing, or diagnosing a multi-stage process or system. |
+| [`break-diagnosis-read-loops`](./skills/break-diagnosis-read-loops/SKILL.md) | `reasoning` | Use when you need to transition cleanly from diagnosis to reversible action instead of looping on repeated upfront inspection after a root cause is localized. |
 | [`calibrate-comparative-instruments`](./skills/calibrate-comparative-instruments/SKILL.md) | `verification` | Use when you need to verify and calibrate custom comparators, scorers, alignment routines, and automated oracles with self-identity, known-perturbation recovery, unit/framing parity, and bias checks before trusting their numbers. |
 | [`chart-storytelling`](./skills/chart-storytelling/SKILL.md) | `reasoning` | Use when you need to calculate the relevant values, create a labeled static chart, and compare it with the source data. |
 | [`code-review`](./skills/code-review/SKILL.md) | `reasoning` | Use when you need to review a patch for concrete behavior defects and report their trigger, effect, source location, and repair direction. |
@@ -95,6 +97,7 @@ git clone https://github.com/MoonlightClarity/blackice-skills.git ~/.agent-skill
 | [`resilient-batch-and-eval-execution`](./skills/resilient-batch-and-eval-execution/SKILL.md) | `reasoning` | Use when you need to protect long-running, parallel, or external-facing multi-item workflows from mixed-version contamination, mid-run crashes, and stale resumes via frozen snapshots, disjoint outputs, version-keyed append-only checkpoints, and separate aggregation. |
 | [`reverse-outline-and-adversarial-analysis`](./skills/reverse-outline-and-adversarial-analysis/SKILL.md) | `analysis` | Use when you need to reconstruct a document, codebase, report, or argument in a multi-level reverse outline and neutral summary before evaluating and adversarially challenging the assessment. |
 | [`review-feedback`](./skills/review-feedback/SKILL.md) | `reasoning` | Work through a reviewer's comments on a pull request or patch, verify each proposed change against callers and requirements, implement supported fixes when requested, and explain disputed suggestions. |
+| [`rich-data-before-diagnosis`](./skills/rich-data-before-diagnosis/SKILL.md) | `analysis` | Use when you need to acquire and organize the highest-signal structured view of a complex subject before chasing individual symptoms with narrow one-off checks. |
 | [`scanned-document-translation`](./skills/scanned-document-translation/SKILL.md) | `documents` | Use when you need to translate forms, certificates, letters or tables from a scan into the requested language. Preserve field alignment, verify identifiers and amounts against the image, and mark unreadable passages. |
 | [`simplest-complete-path`](./skills/simplest-complete-path/SKILL.md) | `reasoning` | Use when you need to find the unmet dependency that controls delivery, check existing state before rebuilding, size work to the stopping condition, and finish the primary outcome before expanding. |
 | [`software-debugging`](./skills/software-debugging/SKILL.md) | `verification` | Use when you need to trace a software symptom to the first wrong result, test the cause, and verify a requested repair. |

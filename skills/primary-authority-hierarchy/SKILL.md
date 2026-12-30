@@ -10,7 +10,7 @@ metadata:
   category: verification
   source_repo: https://github.com/MoonlightClarity/BLACKICE
   blackice_version: "3.0.28"
-  blackice_commit: "c60a27feb4d1058a04bd9f6910d5212311bd233f"
+  blackice_commit: "0b0b5ddbb2faa7cfaeb861c5c0e7365dbf3ba710"
   source_id: "library-primary-authority-hierarchy"
   source_revision: "primary-authority-hierarchy-20261228"
 ---
@@ -65,4 +65,4 @@ An analyst is checking how an agency or platform handles a specific filing rule,
 
 ---
 
-*Originated in [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) v3.0.28 (`c60a27feb4d1`, Apache-2.0).*
+*Originated in [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) v3.0.28 (`0b0b5ddbb2fa`, Apache-2.0).*

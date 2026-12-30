@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "blackice-skills",
-      "description": "156 portable Agent Skills from BLACKICE v3.0.28",
+      "description": "159 portable Agent Skills from BLACKICE v3.0.28",
       "version": "3.0.28",
       "source": "./",
       "author": {
