@@ -1,0 +1,1582 @@
+{
+  "schemaVersion": 1,
+  "upstreamRepo": "https://github.com/MoonlightClarity/BLACKICE",
+  "upstreamVersion": "3.0.28",
+  "upstreamCommit": "c60a27feb4d1058a04bd9f6910d5212311bd233f",
+  "upstreamCommitDate": "2026-12-30T02:47:32-05:00",
+  "exportedAt": "2026-12-30T15:32:30.243Z",
+  "license": "Apache-2.0",
+  "skillCount": 156,
+  "excludedRuntimeSkills": [
+    "browser-captcha",
+    "browser-navigation",
+    "goal-done-when",
+    "job-search",
+    "job-search-config",
+    "linkedin-config",
+    "linkedin-general-use",
+    "personal-context"
+  ],
+  "skills": [
+    {
+      "name": "accessibility-spot-check",
+      "title": "Spot-check web accessibility",
+      "category": "design",
+      "sourceId": "library-accessibility-spot-check",
+      "sourceFile": "lib/skill-library/accessibility-spot-check.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "129771530c9f1424543891578fa59beb4b888ee6ae7d423d25e6c213644cef6d",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/accessibility-spot-check/SKILL.md"
+    },
+    {
+      "name": "active-gap-closing",
+      "title": "Active Gap Closing",
+      "category": "analysis",
+      "sourceId": "library-active-gap-closing",
+      "sourceFile": "lib/skill-library/active-gap-closing.md",
+      "sourceRevision": "active-gap-closing-20261228",
+      "sha256": "914de8afdfdcffd9580fa86671c55f23c91020123a49c68a36ffe5e42474b31e",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/active-gap-closing/SKILL.md"
+    },
+    {
+      "name": "anti-completion-bias",
+      "title": "Anti-Completion Bias",
+      "category": "reasoning",
+      "sourceId": "library-anti-completion-bias",
+      "sourceFile": "lib/skill-library/anti-completion-bias.md",
+      "sourceRevision": "anti-completion-bias-20261227",
+      "sha256": "a7ddb7d30427223abe79818480ed2099825b2dfffdec86af4bd379e33dbaa771",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/anti-completion-bias/SKILL.md"
+    },
+    {
+      "name": "anti-overalignment",
+      "title": "Anti-Overalignment",
+      "category": "reasoning",
+      "sourceId": "builtin-task-grounding",
+      "sourceFile": "lib/release-skills.mjs#builtin-task-grounding",
+      "sourceRevision": "blackice-v3.0.28",
+      "sha256": "02fa1eddb3fefec384ab1ff6285799d0e90f3055c20ad7d24f52e0f0a459f28c",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/anti-overalignment/SKILL.md"
+    },
+    {
+      "name": "audience-draft",
+      "title": "Draft for a specific audience",
+      "category": "writing",
+      "sourceId": "library-audience-draft",
+      "sourceFile": "lib/skill-library/audience-draft.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "3e0963ca9b4b9faadbe94fe52416f53319be462fc574a07ae7ccae1e6b3c1972",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/audience-draft/SKILL.md"
+    },
+    {
+      "name": "calibrate-comparative-instruments",
+      "title": "Calibrate Comparative Instruments",
+      "category": "verification",
+      "sourceId": "library-calibrate-comparative-instruments",
+      "sourceFile": "lib/skill-library/calibrate-comparative-instruments.md",
+      "sourceRevision": "calibrate-comparative-instruments-20261229",
+      "sha256": "115ab686ed6e9dc05b81ebd39e939060c9e45d896335a5b2089e02cccb43a7e8",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/calibrate-comparative-instruments/SKILL.md"
+    },
+    {
+      "name": "chart-storytelling",
+      "title": "Tell a story with a chart",
+      "category": "reasoning",
+      "sourceId": "library-chart-storytelling",
+      "sourceFile": "lib/skill-library/chart-storytelling.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "31240ed3da5cb4eaaa19ad8e7f3cf258f6610cb25dd2bfa606879818a9dce59c",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/chart-storytelling/SKILL.md"
+    },
+    {
+      "name": "code-review",
+      "title": "Review a code change",
+      "category": "reasoning",
+      "sourceId": "library-code-review",
+      "sourceFile": "lib/skill-library/code-review.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "c3294304c9d1af47e6113f47e5095a9cec2314f939f8a79a4e51a39bbcb2d3a4",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/code-review/SKILL.md"
+    },
+    {
+      "name": "compare-options-brief",
+      "title": "Compare practical options",
+      "category": "analysis",
+      "sourceId": "library-compare-options-brief",
+      "sourceFile": "lib/skill-library/compare-options-brief.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "b403a28fe8570a247529a5db908d0001797ec94126c70630cd1c16e636f3fede",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/compare-options-brief/SKILL.md"
+    },
+    {
+      "name": "composition-and-wiring-audit",
+      "title": "Composition and Wiring Audit",
+      "category": "verification",
+      "sourceId": "library-composition-and-wiring-audit",
+      "sourceFile": "lib/skill-library/composition-and-wiring-audit.md",
+      "sourceRevision": "composition-and-wiring-audit-20261229",
+      "sha256": "1d4c9faa3331cf6a8ec713924c44887fd110dbe689b3dc61ef497be2ce54d1d0",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/composition-and-wiring-audit/SKILL.md"
+    },
+    {
+      "name": "concept-diagram",
+      "title": "Draw a concept diagram",
+      "category": "reasoning",
+      "sourceId": "library-concept-diagram",
+      "sourceFile": "lib/skill-library/concept-diagram.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "11066ecd95c0efc6a08e30e5a6c324154727f720e303fd384a8222ad7aad389d",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/concept-diagram/SKILL.md"
+    },
+    {
+      "name": "continuous-observation-and-alignment",
+      "title": "Continuous Observation and Alignment",
+      "category": "reasoning",
+      "sourceId": "library-continuous-observation-and-alignment",
+      "sourceFile": "lib/skill-library/continuous-observation-and-alignment.md",
+      "sourceRevision": "continuous-observation-and-alignment-20261229",
+      "sha256": "8704247996b9abea8925f2c214344f55225236ca943d3e01d7cb54252f325e6e",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/continuous-observation-and-alignment/SKILL.md"
+    },
+    {
+      "name": "controlled-causal-attribution",
+      "title": "Controlled Causal Attribution",
+      "category": "reasoning",
+      "sourceId": "library-controlled-causal-attribution",
+      "sourceFile": "lib/skill-library/controlled-causal-attribution.md",
+      "sourceRevision": "controlled-causal-attribution-20261229",
+      "sha256": "2d23c6ac4e17ab5343048764ea8e7170b290179ae07f8273ae69accbdb4ed032",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/controlled-causal-attribution/SKILL.md"
+    },
+    {
+      "name": "csv-cleanup",
+      "title": "Clean and reconcile CSV data",
+      "category": "documents",
+      "sourceId": "library-csv-cleanup",
+      "sourceFile": "lib/skill-library/csv-cleanup.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "5359a99778270758c3b285e0e2072eab389195f459bf415ab3ac6d696ea64c62",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/csv-cleanup/SKILL.md"
+    },
+    {
+      "name": "data-reconciliation",
+      "title": "Reconcile two lists",
+      "category": "documents",
+      "sourceId": "library-data-reconciliation",
+      "sourceFile": "lib/skill-library/data-reconciliation.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "3673f60b15b71a5106c1b0d7eac97e54dafeb34e5e138ac6d88ac5dba5300027",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/data-reconciliation/SKILL.md"
+    },
+    {
+      "name": "decide-under-incomplete-proof",
+      "title": "Decide Under Incomplete Proof",
+      "category": "reasoning",
+      "sourceId": "library-decide-under-incomplete-proof",
+      "sourceFile": "lib/skill-library/decide-under-incomplete-proof.md",
+      "sourceRevision": "blackice-improvements-20261224",
+      "sha256": "f26ebcf1dab6cca16f6f2f97d6975ef8fa85ef83ab582cb4484f348fe010c664",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/decide-under-incomplete-proof/SKILL.md"
+    },
+    {
+      "name": "document-action-items",
+      "title": "Extract actions from documents",
+      "category": "documents",
+      "sourceId": "library-document-action-items",
+      "sourceFile": "lib/skill-library/document-action-items.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "2e3e13914a2389f9f2246bab173168552d62303335e771b4dc70e2cc8ac6f9aa",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/document-action-items/SKILL.md"
+    },
+    {
+      "name": "document-comparison",
+      "title": "Compare document versions",
+      "category": "documents",
+      "sourceId": "library-document-comparison",
+      "sourceFile": "lib/skill-library/document-comparison.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "e6ffbb8126e2f4f92910a821dc5fd1b696634d1746b44e8f8f2b5b9c65f61677",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/document-comparison/SKILL.md"
+    },
+    {
+      "name": "dont-treat-the-symptoms",
+      "title": "Don't Treat the Symptoms",
+      "category": "verification",
+      "sourceId": "library-dont-treat-the-symptoms",
+      "sourceFile": "lib/skill-library/dont-treat-the-symptoms.md",
+      "sourceRevision": "general-skills-20261225",
+      "sha256": "a629e885b41147f1ce3a13dabe7448efce9f26e1a5e096cdcefb98606ff56d14",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/dont-treat-the-symptoms/SKILL.md"
+    },
+    {
+      "name": "edit-for-clarity",
+      "title": "Edit prose for clarity",
+      "category": "writing",
+      "sourceId": "library-edit-for-clarity",
+      "sourceFile": "lib/skill-library/edit-for-clarity.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "0e2bad0ee9a2c41dba6b98bb6ac0766ecc5f625c08dee4198f5de604d6bbf57f",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/edit-for-clarity/SKILL.md"
+    },
+    {
+      "name": "evidence-brief",
+      "title": "Write an evidence brief",
+      "category": "analysis",
+      "sourceId": "library-evidence-brief",
+      "sourceFile": "lib/skill-library/evidence-brief.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "ecbbad7765e7a5364f35cb997df383d01e97dfe44ef0970100ddeedbc43e5ba3",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/evidence-brief/SKILL.md"
+    },
+    {
+      "name": "expand-a-catalog",
+      "title": "Expand a Catalog",
+      "category": "reasoning",
+      "sourceId": "library-expand-a-catalog",
+      "sourceFile": "lib/skill-library/expand-a-catalog.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "30dbc529af6ad03851793685a0bf24d7f6a265d1667664cb2b6b593bde7976f8",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/expand-a-catalog/SKILL.md"
+    },
+    {
+      "name": "fail-visibly-no-silent-fallbacks",
+      "title": "Fail Visibly (No Silent Fallbacks)",
+      "category": "verification",
+      "sourceId": "library-fail-visibly-no-silent-fallbacks",
+      "sourceFile": "lib/skill-library/fail-visibly-no-silent-fallbacks.md",
+      "sourceRevision": "fail-visibly-no-silent-fallbacks-20261228",
+      "sha256": "299a15c1c8bd105a157743262d8565c624d44db8659baab767d560a6db793b47",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fail-visibly-no-silent-fallbacks/SKILL.md"
+    },
+    {
+      "name": "file-format-recovery",
+      "title": "Decode an unfamiliar file format",
+      "category": "documents",
+      "sourceId": "library-file-format-recovery",
+      "sourceFile": "lib/skill-library/file-format-recovery.md",
+      "sourceRevision": "rea-curation-20261204",
+      "sha256": "4f90201ef0c18f6d5ca8aa9af15ff89d43ce702bff63bed59d9b2680b93c6ed7",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/file-format-recovery/SKILL.md"
+    },
+    {
+      "name": "find-the-unchecked-assumption",
+      "title": "Find the Unchecked Assumption",
+      "category": "design",
+      "sourceId": "library-find-the-unchecked-assumption",
+      "sourceFile": "lib/skill-library/find-the-unchecked-assumption.md",
+      "sourceRevision": "general-skills-20261225",
+      "sha256": "3ba3e3c29fd0806fa20012d4454e931cf3ce4ef6528fa925cc52c76117d41e4b",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/find-the-unchecked-assumption/SKILL.md"
+    },
+    {
+      "name": "first-principles-diagnosis",
+      "title": "First-Principles Diagnosis",
+      "category": "reasoning",
+      "sourceId": "library-first-principles-diagnosis",
+      "sourceFile": "lib/skill-library/first-principles-diagnosis.md",
+      "sourceRevision": "blackice-improvements-20261224",
+      "sha256": "9da3fe8705d552202d0b12cd55f8d2a24d976ca88722506987be3dbee3b372f1",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/first-principles-diagnosis/SKILL.md"
+    },
+    {
+      "name": "first-principles-skill-design",
+      "title": "First-Principles Skill Design",
+      "category": "design",
+      "sourceId": "library-first-principles-skill-design",
+      "sourceFile": "lib/skill-library/first-principles-skill-design.md",
+      "sourceRevision": "blackice-improvements-20261224",
+      "sha256": "64327e34741682e98bd4b4f09745642a43be65cecc98269b13fde0d946902183",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/first-principles-skill-design/SKILL.md"
+    },
+    {
+      "name": "focused-regression",
+      "title": "Verify a code change",
+      "category": "verification",
+      "sourceId": "library-focused-regression",
+      "sourceFile": "lib/skill-library/focused-regression.md",
+      "sourceRevision": "rea-curation-20261204",
+      "sha256": "8a05bd9bfc8d24609387933b4218c3d8512e57bbf816ec7d58109c6ed017532c",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/focused-regression/SKILL.md"
+    },
+    {
+      "name": "fp-adoption-friction",
+      "title": "Explain Adoption Friction",
+      "category": "first-principles",
+      "sourceId": "library-fp-adoption-friction",
+      "sourceFile": "lib/skill-library/fp-adoption-friction.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "36ae8474dcc030bee166ed212c64a54d0e9233c0c07794f01f11b76318dd9314",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-adoption-friction/SKILL.md"
+    },
+    {
+      "name": "fp-analyze-complexity-and-scale",
+      "title": "Analyze Computational Complexity and Scale",
+      "category": "first-principles",
+      "sourceId": "library-fp-analyze-complexity-and-scale",
+      "sourceFile": "lib/skill-library/fp-analyze-complexity-and-scale.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "42daadc919d22893614f873000a0bb0541136768e5ed48a95853623ac0ef7e85",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-analyze-complexity-and-scale/SKILL.md"
+    },
+    {
+      "name": "fp-analyze-critical-paths",
+      "title": "Analyze Execution Dependencies",
+      "category": "first-principles",
+      "sourceId": "library-fp-analyze-critical-paths",
+      "sourceFile": "lib/skill-library/fp-analyze-critical-paths.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "0f029ad1cb34c068f04eeca59f1dd01eddd3b3120555deeeffd472e091cbf069",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-analyze-critical-paths/SKILL.md"
+    },
+    {
+      "name": "fp-analyze-feedback-stability",
+      "title": "Analyze Feedback Stability",
+      "category": "first-principles",
+      "sourceId": "library-fp-analyze-feedback-stability",
+      "sourceFile": "lib/skill-library/fp-analyze-feedback-stability.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "70de216ca157a5573bfbf1e19e0ebb5156472b8b6a148e4cc62726dc37a958e5",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-analyze-feedback-stability/SKILL.md"
+    },
+    {
+      "name": "fp-analyze-quantization-error",
+      "title": "Analyze Quantization Error",
+      "category": "first-principles",
+      "sourceId": "library-fp-analyze-quantization-error",
+      "sourceFile": "lib/skill-library/fp-analyze-quantization-error.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "240a6d6854454086b4ebb8bb49a2bba504d2a3defe8d25ec70862740d2d1c578",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-analyze-quantization-error/SKILL.md"
+    },
+    {
+      "name": "fp-assess-system-reliability",
+      "title": "Assess System Reliability",
+      "category": "first-principles",
+      "sourceId": "library-fp-assess-system-reliability",
+      "sourceFile": "lib/skill-library/fp-assess-system-reliability.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "997e660555cd5532880a6a32872e401a43419808e40c686e4b2ae42f25ab1beb",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-assess-system-reliability/SKILL.md"
+    },
+    {
+      "name": "fp-audit-selection",
+      "title": "Audit Sampling and Selection",
+      "category": "first-principles",
+      "sourceId": "library-fp-audit-selection",
+      "sourceFile": "lib/skill-library/fp-audit-selection.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "803fbc295bbe4f4640d3c8dcb1f7e5abed3ea7250d459707db34a69e3eb5203d",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-audit-selection/SKILL.md"
+    },
+    {
+      "name": "fp-balance-flows",
+      "title": "Balance Stocks, Flows, and Residuals",
+      "category": "first-principles",
+      "sourceId": "library-fp-balance-flows",
+      "sourceFile": "lib/skill-library/fp-balance-flows.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "b5ed977df4e0564ad40fb6a64dab6f3e88b42108bd47839d0a9919d403676d01",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-balance-flows/SKILL.md"
+    },
+    {
+      "name": "fp-balance-thermal-power",
+      "title": "Balance Thermal Power",
+      "category": "first-principles",
+      "sourceId": "library-fp-balance-thermal-power",
+      "sourceFile": "lib/skill-library/fp-balance-thermal-power.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "74ca835bf77e4ffe307db25f7d309823ec6ac24db05fabcf41e91c20c1324a93",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-balance-thermal-power/SKILL.md"
+    },
+    {
+      "name": "fp-benchmark-comparable-work",
+      "title": "Benchmark Comparable Work",
+      "category": "first-principles",
+      "sourceId": "library-fp-benchmark-comparable-work",
+      "sourceFile": "lib/skill-library/fp-benchmark-comparable-work.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "be82749e9ffef6d3589e32e43a3f414bf2ce56dfbf0c257fb95832974e4db2f3",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-benchmark-comparable-work/SKILL.md"
+    },
+    {
+      "name": "fp-bound-queueing-and-backpressure",
+      "title": "Bound Queueing and Backpressure",
+      "category": "first-principles",
+      "sourceId": "library-fp-bound-queueing-and-backpressure",
+      "sourceFile": "lib/skill-library/fp-bound-queueing-and-backpressure.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "8f51d7ef40fd2a3acbf0c93e5d8a0b401832e1187004f55e30ed1f68ffe57f3d",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-bound-queueing-and-backpressure/SKILL.md"
+    },
+    {
+      "name": "fp-bound-system",
+      "title": "Bound the System",
+      "category": "first-principles",
+      "sourceId": "library-fp-bound-system",
+      "sourceFile": "lib/skill-library/fp-bound-system.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "b44d6273eb6fa1fe31b3c30acd190ff1ffbd4217499504273a7effbab8f8074b",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-bound-system/SKILL.md"
+    },
+    {
+      "name": "fp-budget-context-and-kv-cache",
+      "title": "Budget Context and KV Cache",
+      "category": "first-principles",
+      "sourceId": "library-fp-budget-context-and-kv-cache",
+      "sourceFile": "lib/skill-library/fp-budget-context-and-kv-cache.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "571cf82d5721fbc248ef9786b8957aef4dc6b8387d85cb2c045fc6a6fd0ef770",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-budget-context-and-kv-cache/SKILL.md"
+    },
+    {
+      "name": "fp-calculate-memory-liveness",
+      "title": "Calculate Memory Liveness",
+      "category": "first-principles",
+      "sourceId": "library-fp-calculate-memory-liveness",
+      "sourceFile": "lib/skill-library/fp-calculate-memory-liveness.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "0caed3c690f3883931af98ce18332238c4e0f0dd77acf45dff080e3ccded2acb",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-calculate-memory-liveness/SKILL.md"
+    },
+    {
+      "name": "fp-cash-timing",
+      "title": "Reconcile Cash Timing",
+      "category": "first-principles",
+      "sourceId": "library-fp-cash-timing",
+      "sourceFile": "lib/skill-library/fp-cash-timing.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "03fc097688c2e9089790defa3ca362404c5f235dd6b5711671029d2736ffc631",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-cash-timing/SKILL.md"
+    },
+    {
+      "name": "fp-check-dimensions",
+      "title": "Check Dimensions and Units",
+      "category": "first-principles",
+      "sourceId": "library-fp-check-dimensions",
+      "sourceFile": "lib/skill-library/fp-check-dimensions.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "2b54a7c01bfd0a4bdb5c315debb721f8e2c23e78fa0e67646d36f5cbcb2d44c7",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-check-dimensions/SKILL.md"
+    },
+    {
+      "name": "fp-commons-externalities",
+      "title": "Reason About Commons and Externalities",
+      "category": "first-principles",
+      "sourceId": "library-fp-commons-externalities",
+      "sourceFile": "lib/skill-library/fp-commons-externalities.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "947487a7489ecb614600a0e6e928f58842a455f7558bb44da7c4f9d08c013c0f",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-commons-externalities/SKILL.md"
+    },
+    {
+      "name": "fp-compare-effects",
+      "title": "Compare Effects and Practical Magnitude",
+      "category": "first-principles",
+      "sourceId": "library-fp-compare-effects",
+      "sourceFile": "lib/skill-library/fp-compare-effects.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "fd42130518189db67eb8b0da14ec8d191cc5a8c30b231f7d062d45145648f898",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-compare-effects/SKILL.md"
+    },
+    {
+      "name": "fp-compare-hypotheses",
+      "title": "Compare Competing Hypotheses",
+      "category": "first-principles",
+      "sourceId": "library-fp-compare-hypotheses",
+      "sourceFile": "lib/skill-library/fp-compare-hypotheses.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "1c931649cbcd3f15d9eaf241913dc259df43e52115b0fd4569a43542d5e4f366",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-compare-hypotheses/SKILL.md"
+    },
+    {
+      "name": "fp-competing-accounts",
+      "title": "Compare Competing Accounts",
+      "category": "first-principles",
+      "sourceId": "library-fp-competing-accounts",
+      "sourceFile": "lib/skill-library/fp-competing-accounts.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "13f67e1b185e971e45caaa5ac9abf06bf9b5dabbe150b8d24348687de0cf14ec",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-competing-accounts/SKILL.md"
+    },
+    {
+      "name": "fp-concept-teaching",
+      "title": "Teach Through Conceptual Distinctions",
+      "category": "first-principles",
+      "sourceId": "library-fp-concept-teaching",
+      "sourceFile": "lib/skill-library/fp-concept-teaching.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "d1c89d39b53af2c63db8890e8426a8482d64e5f7705ca992d1cd7faba3018bd7",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-concept-teaching/SKILL.md"
+    },
+    {
+      "name": "fp-coordination-rights",
+      "title": "Locate Coordination Failures",
+      "category": "first-principles",
+      "sourceId": "library-fp-coordination-rights",
+      "sourceFile": "lib/skill-library/fp-coordination-rights.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "c3cda14d9b4665c14d5736fde339f4f9ac03fcbc84a247b70917bc5bec2e1dd9",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-coordination-rights/SKILL.md"
+    },
+    {
+      "name": "fp-deception-analysis",
+      "title": "Test Adversarial Accounts",
+      "category": "first-principles",
+      "sourceId": "library-fp-deception-analysis",
+      "sourceFile": "lib/skill-library/fp-deception-analysis.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "2d30b363e08594d71223a0c49b2e13f27e6bc5e94eb0fa04ef70379e78c27c26",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-deception-analysis/SKILL.md"
+    },
+    {
+      "name": "fp-decompose-first-principles",
+      "title": "Decompose from First Principles",
+      "category": "first-principles",
+      "sourceId": "library-fp-decompose-first-principles",
+      "sourceFile": "lib/skill-library/fp-decompose-first-principles.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "039a8d3a03994d5b07ff9149417d4ce7b2a0d191f9a172b45a2460b3c40bee9d",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-decompose-first-principles/SKILL.md"
+    },
+    {
+      "name": "fp-define-measurement",
+      "title": "Define the Measurement",
+      "category": "first-principles",
+      "sourceId": "library-fp-define-measurement",
+      "sourceFile": "lib/skill-library/fp-define-measurement.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "423e5487dab6ba41bd8069be5eccf4d7af75359a7b485cf95c19e25b164863d0",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-define-measurement/SKILL.md"
+    },
+    {
+      "name": "fp-design-discriminating-test",
+      "title": "Design a Discriminating Test",
+      "category": "first-principles",
+      "sourceId": "library-fp-design-discriminating-test",
+      "sourceFile": "lib/skill-library/fp-design-discriminating-test.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "207d57f238387317111b58610e3baeffb7ce8e9269da9faa87ead80babe23967",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-design-discriminating-test/SKILL.md"
+    },
+    {
+      "name": "fp-design-experiment",
+      "title": "Design an Informative Experiment",
+      "category": "first-principles",
+      "sourceId": "library-fp-design-experiment",
+      "sourceFile": "lib/skill-library/fp-design-experiment.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "83e66cedb151c3d4db64d3ce19b27bb5530842a4d9eab19659cf93f99b3bb86e",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-design-experiment/SKILL.md"
+    },
+    {
+      "name": "fp-detect-evaluation-leakage",
+      "title": "Detect Evaluation Leakage",
+      "category": "first-principles",
+      "sourceId": "library-fp-detect-evaluation-leakage",
+      "sourceFile": "lib/skill-library/fp-detect-evaluation-leakage.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "1404c4162aeeb1f3e99acf2cb83b0c9c5689f825f9610827db530f57cc722723",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-detect-evaluation-leakage/SKILL.md"
+    },
+    {
+      "name": "fp-diagnose-training-signals",
+      "title": "Diagnose Training Signals",
+      "category": "first-principles",
+      "sourceId": "library-fp-diagnose-training-signals",
+      "sourceFile": "lib/skill-library/fp-diagnose-training-signals.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "8f3c2aa13ee620ab04319bd0a4bccf6d4b5f2ef4f030f25328ae40e7a9aeb2af",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-diagnose-training-signals/SKILL.md"
+    },
+    {
+      "name": "fp-draw-causal-model",
+      "title": "Draw a Causal Model",
+      "category": "first-principles",
+      "sourceId": "library-fp-draw-causal-model",
+      "sourceFile": "lib/skill-library/fp-draw-causal-model.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "cd57455319acb66c14cd273a837318ed9fd0a965e5d9bb47a92256aac75f58ed",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-draw-causal-model/SKILL.md"
+    },
+    {
+      "name": "fp-estimate-scale",
+      "title": "Estimate Scale and Dominant Terms",
+      "category": "first-principles",
+      "sourceId": "library-fp-estimate-scale",
+      "sourceFile": "lib/skill-library/fp-estimate-scale.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "8c33841de3d4c7f9df4322c141f5accbc1856b5a5e6240d7bb899f57f0416540",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-estimate-scale/SKILL.md"
+    },
+    {
+      "name": "fp-expose-tradeoffs",
+      "title": "Expose Tradeoffs and Dominated Options",
+      "category": "first-principles",
+      "sourceId": "library-fp-expose-tradeoffs",
+      "sourceFile": "lib/skill-library/fp-expose-tradeoffs.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "11b551ef71b8de07c945264ee579696c2d77e22f9808d472536178b38146e582",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-expose-tradeoffs/SKILL.md"
+    },
+    {
+      "name": "fp-find-counterexamples",
+      "title": "Find Minimal Counterexamples",
+      "category": "first-principles",
+      "sourceId": "library-fp-find-counterexamples",
+      "sourceFile": "lib/skill-library/fp-find-counterexamples.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "5cb5eb8352db582e33912607e33077a20c88cacb7a073feb08c4cd73f565e284",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-find-counterexamples/SKILL.md"
+    },
+    {
+      "name": "fp-first-principles",
+      "title": "First Principles Reasoning",
+      "category": "first-principles",
+      "sourceId": "library-fp-first-principles",
+      "sourceFile": "lib/skill-library/fp-first-principles.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "ebb4a7a07e983752bb78f2216b9933006cdd59e1dcaa6b1e1d290b177108ea54",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-first-principles/SKILL.md"
+    },
+    {
+      "name": "fp-historical-causation",
+      "title": "Reconstruct Historical Causes",
+      "category": "first-principles",
+      "sourceId": "library-fp-historical-causation",
+      "sourceFile": "lib/skill-library/fp-historical-causation.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "2ec81f93c5adce85d7b460adbbd23dd1272ed3f3488f88a90737e45f799cdb5f",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-historical-causation/SKILL.md"
+    },
+    {
+      "name": "fp-incentive-design",
+      "title": "Derive Incentive Responses",
+      "category": "first-principles",
+      "sourceId": "library-fp-incentive-design",
+      "sourceFile": "lib/skill-library/fp-incentive-design.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "5180452ab64083d7e45b674523805575c60b03b8098a92e12a9cca35034a349c",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-incentive-design/SKILL.md"
+    },
+    {
+      "name": "fp-information-findability",
+      "title": "Organize Information for Retrieval",
+      "category": "first-principles",
+      "sourceId": "library-fp-information-findability",
+      "sourceFile": "lib/skill-library/fp-information-findability.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "fc309bc2d8c83831df882b2d95548fbc212f63165da09bc84dcbd090f0bc1a3c",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-information-findability/SKILL.md"
+    },
+    {
+      "name": "fp-inspect-multimodal-alignment",
+      "title": "Inspect Multimodal Alignment",
+      "category": "first-principles",
+      "sourceId": "library-fp-inspect-multimodal-alignment",
+      "sourceFile": "lib/skill-library/fp-inspect-multimodal-alignment.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "438d0af993103f68f05f33fbd5be8bd93c5ca7f5c34fca5a7aabcd688a10007c",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-inspect-multimodal-alignment/SKILL.md"
+    },
+    {
+      "name": "fp-intelligence-requirements",
+      "title": "Frame Intelligence Requirements",
+      "category": "first-principles",
+      "sourceId": "library-fp-intelligence-requirements",
+      "sourceFile": "lib/skill-library/fp-intelligence-requirements.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "a460cb0c952e200dde5b0f3d6a96e73f330dda7068f16a4de72a210a112f291b",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-intelligence-requirements/SKILL.md"
+    },
+    {
+      "name": "fp-interaction-state",
+      "title": "Model Observable Interaction States",
+      "category": "first-principles",
+      "sourceId": "library-fp-interaction-state",
+      "sourceFile": "lib/skill-library/fp-interaction-state.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "e57c5938df25c8e4f769317fa61c05fb2488a434e68fe10d714b64836cbfa43b",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-interaction-state/SKILL.md"
+    },
+    {
+      "name": "fp-isolate-model-runtime-failures",
+      "title": "Isolate Model and Runtime Failures",
+      "category": "first-principles",
+      "sourceId": "library-fp-isolate-model-runtime-failures",
+      "sourceFile": "lib/skill-library/fp-isolate-model-runtime-failures.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "471a54b6be7357f55f55db3eb43594ccb7ffaa85c3f4ee6faa8e1f72b7791aba",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-isolate-model-runtime-failures/SKILL.md"
+    },
+    {
+      "name": "fp-legal-rule-application",
+      "title": "Apply Legal Rules to Supported Facts",
+      "category": "first-principles",
+      "sourceId": "library-fp-legal-rule-application",
+      "sourceFile": "lib/skill-library/fp-legal-rule-application.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "f781785bd9eb5a4d188021d0cf1d31cdcff371a1b1057110966822f58bdb6632",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-legal-rule-application/SKILL.md"
+    },
+    {
+      "name": "fp-localize-regressions",
+      "title": "Localize Regressions",
+      "category": "first-principles",
+      "sourceId": "library-fp-localize-regressions",
+      "sourceFile": "lib/skill-library/fp-localize-regressions.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "a0d9e04bd038f71b933ca36e6d7ab2245cb33aa37dee090364bc2e570cdd831d",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-localize-regressions/SKILL.md"
+    },
+    {
+      "name": "fp-make-buy-contract",
+      "title": "Compare Making, Buying and Contracting",
+      "category": "first-principles",
+      "sourceId": "library-fp-make-buy-contract",
+      "sourceFile": "lib/skill-library/fp-make-buy-contract.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "61840710eba105c363c7ba1a6e268b51bb01618ba08ed86a8b29c60a33c2f1f5",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-make-buy-contract/SKILL.md"
+    },
+    {
+      "name": "fp-map-analogies",
+      "title": "Map Structural Analogies and Transfer",
+      "category": "first-principles",
+      "sourceId": "library-fp-map-analogies",
+      "sourceFile": "lib/skill-library/fp-map-analogies.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "aa6561b67b502813ba42cff9764558911fb564806e4cc9fb8d4413dbd39e9c67",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-map-analogies/SKILL.md"
+    },
+    {
+      "name": "fp-market-substitution",
+      "title": "Map Market Substitution",
+      "category": "first-principles",
+      "sourceId": "library-fp-market-substitution",
+      "sourceFile": "lib/skill-library/fp-market-substitution.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "72be54b38102808b7bfd1f1ad7d238061e13ee527c7a9490525a2369d201788c",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-market-substitution/SKILL.md"
+    },
+    {
+      "name": "fp-metric-gaming",
+      "title": "Test Metrics Against Adaptive Behavior",
+      "category": "first-principles",
+      "sourceId": "library-fp-metric-gaming",
+      "sourceFile": "lib/skill-library/fp-metric-gaming.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "0bbad5547d9bc47b978b163d09c4817b2952f1cd68ed5f74c23f83e71a5bd296",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-metric-gaming/SKILL.md"
+    },
+    {
+      "name": "fp-model-concurrent-interleavings",
+      "title": "Model Concurrent Interleavings",
+      "category": "first-principles",
+      "sourceId": "library-fp-model-concurrent-interleavings",
+      "sourceFile": "lib/skill-library/fp-model-concurrent-interleavings.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "35f0e8c915d3911656519adf930d4efad8c7d583a95f6784bc05d033581e7df8",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-model-concurrent-interleavings/SKILL.md"
+    },
+    {
+      "name": "fp-model-conservation-networks",
+      "title": "Model Conservation Networks",
+      "category": "first-principles",
+      "sourceId": "library-fp-model-conservation-networks",
+      "sourceFile": "lib/skill-library/fp-model-conservation-networks.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "fa05eb0f8c1c5cf855c98fc3d44ceff253414aeeed13ab9db38d587aa22c1acc",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-model-conservation-networks/SKILL.md"
+    },
+    {
+      "name": "fp-negotiation-trades",
+      "title": "Construct Negotiation Trades",
+      "category": "first-principles",
+      "sourceId": "library-fp-negotiation-trades",
+      "sourceFile": "lib/skill-library/fp-negotiation-trades.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "904677c99adef599222902bd25e44782828efc2243af9311f940e6dc16457e4b",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-negotiation-trades/SKILL.md"
+    },
+    {
+      "name": "fp-policy-incidence",
+      "title": "Trace Policy Incidence and Responses",
+      "category": "first-principles",
+      "sourceId": "library-fp-policy-incidence",
+      "sourceFile": "lib/skill-library/fp-policy-incidence.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "228bdfab0b244e4082b50e7a1e7fc271012110f703fa5f384842a56d8baacb39",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-policy-incidence/SKILL.md"
+    },
+    {
+      "name": "fp-policy-mechanism",
+      "title": "Derive Policy Mechanisms and Delivery",
+      "category": "first-principles",
+      "sourceId": "library-fp-policy-mechanism",
+      "sourceFile": "lib/skill-library/fp-policy-mechanism.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "274153e24f961351d200f69d059fd631793cd1af1e7c6736cab3cd0081d13598",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-policy-mechanism/SKILL.md"
+    },
+    {
+      "name": "fp-pricing-response",
+      "title": "Derive Pricing Response Thresholds",
+      "category": "first-principles",
+      "sourceId": "library-fp-pricing-response",
+      "sourceFile": "lib/skill-library/fp-pricing-response.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "0ed685ee05581775fc021e366869e90d3349bc59a7799a2e48008de1c3c3ac30",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-pricing-response/SKILL.md"
+    },
+    {
+      "name": "fp-profile-compute-data-movement",
+      "title": "Profile Compute and Data Movement",
+      "category": "first-principles",
+      "sourceId": "library-fp-profile-compute-data-movement",
+      "sourceFile": "lib/skill-library/fp-profile-compute-data-movement.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "eb573358ee67a49aff9e68f4535989d12a0b10731a0ead5bd508122a13e21529",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-profile-compute-data-movement/SKILL.md"
+    },
+    {
+      "name": "fp-propagate-uncertainty",
+      "title": "Propagate Uncertainty Through Calculations",
+      "category": "first-principles",
+      "sourceId": "library-fp-propagate-uncertainty",
+      "sourceFile": "lib/skill-library/fp-propagate-uncertainty.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "e65145639adf21bb9fba83b55bc74fd19f4753f2402a5997dbb4c50fc176be95",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-propagate-uncertainty/SKILL.md"
+    },
+    {
+      "name": "fp-prove-invariants",
+      "title": "Prove Invariants Across State Changes",
+      "category": "first-principles",
+      "sourceId": "library-fp-prove-invariants",
+      "sourceFile": "lib/skill-library/fp-prove-invariants.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "e6d23c56c56cc2b15410b844417517af94668822b8c1610d920893c1e0136cd5",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-prove-invariants/SKILL.md"
+    },
+    {
+      "name": "fp-qualitative-needs",
+      "title": "Derive Needs from Qualitative Evidence",
+      "category": "first-principles",
+      "sourceId": "library-fp-qualitative-needs",
+      "sourceFile": "lib/skill-library/fp-qualitative-needs.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "e56111addb67934cc2716c7cf0b88dfce39cf4314507ed51d918068d70127cba",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-qualitative-needs/SKILL.md"
+    },
+    {
+      "name": "fp-reason-cache-validity",
+      "title": "Reason About Cache Validity",
+      "category": "first-principles",
+      "sourceId": "library-fp-reason-cache-validity",
+      "sourceFile": "lib/skill-library/fp-reason-cache-validity.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "32c9b98cdad809c6447ad2063a2a84d3806d4968239323f89ffa7669c6112106",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-reason-cache-validity/SKILL.md"
+    },
+    {
+      "name": "fp-reason-force-and-constraint",
+      "title": "Reason About Forces and Constraints",
+      "category": "first-principles",
+      "sourceId": "library-fp-reason-force-and-constraint",
+      "sourceFile": "lib/skill-library/fp-reason-force-and-constraint.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "6d00ca4cbf142d3dd68f630cca5c42c5b6f600b116b073e60ecac48d108f829b",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-reason-force-and-constraint/SKILL.md"
+    },
+    {
+      "name": "fp-reason-interventions",
+      "title": "Reason About Interventions and Counterfactuals",
+      "category": "first-principles",
+      "sourceId": "library-fp-reason-interventions",
+      "sourceFile": "lib/skill-library/fp-reason-interventions.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "a534592eeb49e2e8cb396d0d054f6e55f3cd9f2043cf3184b1a85d6df0734ffb",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-reason-interventions/SKILL.md"
+    },
+    {
+      "name": "fp-reconcile-constraints",
+      "title": "Reconcile Constraints and Feasibility",
+      "category": "first-principles",
+      "sourceId": "library-fp-reconcile-constraints",
+      "sourceFile": "lib/skill-library/fp-reconcile-constraints.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "3286dcf980db4f6a49cd242bd042b2b03ef708253b9ed5420e4a2f5f3d99c740",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-reconcile-constraints/SKILL.md"
+    },
+    {
+      "name": "fp-reconcile-version-lineage",
+      "title": "Reconcile Version Lineage",
+      "category": "first-principles",
+      "sourceId": "library-fp-reconcile-version-lineage",
+      "sourceFile": "lib/skill-library/fp-reconcile-version-lineage.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "913fa1f6a056e85fdf68b99df4b70f59a061fb648945ccab83844fc4e7dea586",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-reconcile-version-lineage/SKILL.md"
+    },
+    {
+      "name": "fp-recover-idempotent-effects",
+      "title": "Recover Idempotent Effects",
+      "category": "first-principles",
+      "sourceId": "library-fp-recover-idempotent-effects",
+      "sourceFile": "lib/skill-library/fp-recover-idempotent-effects.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "aaa3819e764691ffbb566c9c1cb700dd70d22490d673f50d4e432841ecd8d671",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-recover-idempotent-effects/SKILL.md"
+    },
+    {
+      "name": "fp-rules-in-use",
+      "title": "Identify Rules in Use",
+      "category": "first-principles",
+      "sourceId": "library-fp-rules-in-use",
+      "sourceFile": "lib/skill-library/fp-rules-in-use.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "3fbb4639c75caef194fa102d64936f218940bf87c52280652b098f4fa7e2d565",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-rules-in-use/SKILL.md"
+    },
+    {
+      "name": "fp-select-physical-regimes",
+      "title": "Select Physical Regimes",
+      "category": "first-principles",
+      "sourceId": "library-fp-select-physical-regimes",
+      "sourceFile": "lib/skill-library/fp-select-physical-regimes.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "656b05a1f30551b9566f165b8fe96b20187fcf4cb7a66995f74423c896961d53",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-select-physical-regimes/SKILL.md"
+    },
+    {
+      "name": "fp-sequence-decisions",
+      "title": "Sequence Decisions to Learn and Preserve Options",
+      "category": "first-principles",
+      "sourceId": "library-fp-sequence-decisions",
+      "sourceFile": "lib/skill-library/fp-sequence-decisions.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "de54e8dcdebe69344c843393b0e0e6716b508447c9c6b9e1db3b1f92a3a2fda1",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-sequence-decisions/SKILL.md"
+    },
+    {
+      "name": "fp-state-machine-invariants",
+      "title": "State Machine Invariants",
+      "category": "first-principles",
+      "sourceId": "library-fp-state-machine-invariants",
+      "sourceFile": "lib/skill-library/fp-state-machine-invariants.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "882b929bdcf8e7269ea0459ec7a2a9bbab3ca9fff64f48e73d9b22248382af90",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-state-machine-invariants/SKILL.md"
+    },
+    {
+      "name": "fp-test-distribution-transfer",
+      "title": "Test Distribution Transfer",
+      "category": "first-principles",
+      "sourceId": "library-fp-test-distribution-transfer",
+      "sourceFile": "lib/skill-library/fp-test-distribution-transfer.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "2f0660fea7b430a2a13d11f293f72e05ac24d1d85dc507ef5f592309e6e0fdec",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-test-distribution-transfer/SKILL.md"
+    },
+    {
+      "name": "fp-test-entailment",
+      "title": "Test Whether Evidence Supports the Claim",
+      "category": "first-principles",
+      "sourceId": "library-fp-test-entailment",
+      "sourceFile": "lib/skill-library/fp-test-entailment.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "43f7324974a779b3fde2583d4da2a6c506b794a6823fac5ae1d4ec7492371e36",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-test-entailment/SKILL.md"
+    },
+    {
+      "name": "fp-test-limits",
+      "title": "Test Limits and Boundary Cases",
+      "category": "first-principles",
+      "sourceId": "library-fp-test-limits",
+      "sourceFile": "lib/skill-library/fp-test-limits.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "bfc01dd058b4187d196e929d7f4ff70292cfbe4fc64bc6864b931b40f3e1c6d8",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-test-limits/SKILL.md"
+    },
+    {
+      "name": "fp-test-semantic-properties",
+      "title": "Test Semantic Properties",
+      "category": "first-principles",
+      "sourceId": "library-fp-test-semantic-properties",
+      "sourceFile": "lib/skill-library/fp-test-semantic-properties.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "8920fdfa22ca6b5ba8a73be7635895a2d791fe23b7a5ac7939a95cd5876c7be1",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-test-semantic-properties/SKILL.md"
+    },
+    {
+      "name": "fp-test-sensitivity",
+      "title": "Test Sensitivity and Decision Thresholds",
+      "category": "first-principles",
+      "sourceId": "library-fp-test-sensitivity",
+      "sourceFile": "lib/skill-library/fp-test-sensitivity.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "55d88480b53452ea5c8e75c545f33700bad96d4bbbedd75fe45b7946fdb9db6c",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-test-sensitivity/SKILL.md"
+    },
+    {
+      "name": "fp-trace-evidence",
+      "title": "Trace Evidence and Provenance",
+      "category": "first-principles",
+      "sourceId": "library-fp-trace-evidence",
+      "sourceFile": "lib/skill-library/fp-trace-evidence.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "d8c33fcaaaabfbc5b08f8bba3df6b77cbfcd1ae9c698bfd6b440956a785b1086",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-trace-evidence/SKILL.md"
+    },
+    {
+      "name": "fp-trace-interface-contracts",
+      "title": "Trace Interface Contracts",
+      "category": "first-principles",
+      "sourceId": "library-fp-trace-interface-contracts",
+      "sourceFile": "lib/skill-library/fp-trace-interface-contracts.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "1ec6d6b58820331a9df06dc52cc642d75820a954dee7f5722491f46d18baca4c",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-trace-interface-contracts/SKILL.md"
+    },
+    {
+      "name": "fp-track-assumptions",
+      "title": "Track Consequential Assumptions",
+      "category": "first-principles",
+      "sourceId": "library-fp-track-assumptions",
+      "sourceFile": "lib/skill-library/fp-track-assumptions.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "12c6090d919f0470740bab4373d7ef27bb8973cd214eaf42b5e28b604c115d59",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-track-assumptions/SKILL.md"
+    },
+    {
+      "name": "fp-unit-economics",
+      "title": "Derive Unit Economics",
+      "category": "first-principles",
+      "sourceId": "library-fp-unit-economics",
+      "sourceFile": "lib/skill-library/fp-unit-economics.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "9bfd91162cd977208dce3b0c546b57447b491c30ed538261d60cc90be47807b4",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-unit-economics/SKILL.md"
+    },
+    {
+      "name": "fp-update-beliefs",
+      "title": "Update Beliefs with Base Rates and Evidence",
+      "category": "first-principles",
+      "sourceId": "library-fp-update-beliefs",
+      "sourceFile": "lib/skill-library/fp-update-beliefs.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "c72723314556eb2859a399fe21afea80ffda6391b15bdf5edfb1946f94dc7eaf",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-update-beliefs/SKILL.md"
+    },
+    {
+      "name": "fp-user-task-model",
+      "title": "Derive the User's Task Model",
+      "category": "first-principles",
+      "sourceId": "library-fp-user-task-model",
+      "sourceFile": "lib/skill-library/fp-user-task-model.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "547526ced95b065e99fb1ee45f528981c0c3189465ff25d4cc1d807090526706",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-user-task-model/SKILL.md"
+    },
+    {
+      "name": "fp-validate-model",
+      "title": "Validate Models Against Their Intended Use",
+      "category": "first-principles",
+      "sourceId": "library-fp-validate-model",
+      "sourceFile": "lib/skill-library/fp-validate-model.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "7aed5868b29a68b466dda55b70adae80504a03d49957a5c01328f11fc9a537fd",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-validate-model/SKILL.md"
+    },
+    {
+      "name": "fp-value-information",
+      "title": "Value Information Before Gathering It",
+      "category": "first-principles",
+      "sourceId": "library-fp-value-information",
+      "sourceFile": "lib/skill-library/fp-value-information.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "eb1dedb0302573884a171fedb5390c15725151728bc88afca13af690003bcf0a",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-value-information/SKILL.md"
+    },
+    {
+      "name": "fp-verify-simulation-convergence",
+      "title": "Verify Simulation Convergence",
+      "category": "first-principles",
+      "sourceId": "library-fp-verify-simulation-convergence",
+      "sourceFile": "lib/skill-library/fp-verify-simulation-convergence.md",
+      "sourceRevision": "first-principles-20261127",
+      "sha256": "981fe9fcac9f867c2ff9018b8c42ced0fec5f18429da71b47d18535caa66dec5",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/fp-verify-simulation-convergence/SKILL.md"
+    },
+    {
+      "name": "funnel-bottleneck-diagnosis",
+      "title": "Funnel Bottleneck Diagnosis",
+      "category": "writing",
+      "sourceId": "library-funnel-bottleneck-diagnosis",
+      "sourceFile": "lib/skill-library/funnel-bottleneck-diagnosis.md",
+      "sourceRevision": "blackice-improvements-20261224",
+      "sha256": "4e1528143d1d6100412b9e73ffccdf2377d77b358b179a84c9517af9fefb6b04",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/funnel-bottleneck-diagnosis/SKILL.md"
+    },
+    {
+      "name": "github-contribution",
+      "title": "Contribute through GitHub CLI",
+      "category": "engineering",
+      "sourceId": "library-github-contribution",
+      "sourceFile": "lib/skill-library/github-contribution.md",
+      "sourceRevision": "github-contribution-20261130",
+      "sha256": "a2616db547138b2f6f87bcd4675f9b48ab819e8eeae739cf17d754587f758af1",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/github-contribution/SKILL.md"
+    },
+    {
+      "name": "handoff-and-summary-hygiene",
+      "title": "Handoff and Summary Hygiene",
+      "category": "verification",
+      "sourceId": "library-handoff-and-summary-hygiene",
+      "sourceFile": "lib/skill-library/handoff-and-summary-hygiene.md",
+      "sourceRevision": "handoff-and-summary-hygiene-20261228",
+      "sha256": "843a0d2937d58dcab7b2d74393f61c47e7874b62ff438f1bf47c5890fd4664b1",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/handoff-and-summary-hygiene/SKILL.md"
+    },
+    {
+      "name": "inbox-triage",
+      "title": "Triage an inbox and track follow-ups",
+      "category": "writing",
+      "sourceId": "library-inbox-triage",
+      "sourceFile": "lib/skill-library/inbox-triage.md",
+      "sourceRevision": "rea-curation-20261204",
+      "sha256": "4bd76fff267045a9bbd4b0d3de8f9a334e8d2bddc91df69866baea6c9156384f",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/inbox-triage/SKILL.md"
+    },
+    {
+      "name": "independent-checks-and-falsification",
+      "title": "Independent Checks and Falsification",
+      "category": "verification",
+      "sourceId": "library-independent-checks-and-falsification",
+      "sourceFile": "lib/skill-library/independent-checks-and-falsification.md",
+      "sourceRevision": "independent-checks-and-falsification-20261229",
+      "sha256": "ee8d8e281e8f55aa97b0a6061e9958e1450e1ee07f12772d2a627ea5a25ea7b6",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/independent-checks-and-falsification/SKILL.md"
+    },
+    {
+      "name": "independent-verification-and-closure",
+      "title": "Independent Verification and Closure",
+      "category": "verification",
+      "sourceId": "library-independent-verification-and-closure",
+      "sourceFile": "lib/skill-library/independent-verification-and-closure.md",
+      "sourceRevision": "independent-verification-and-closure-20261228",
+      "sha256": "8bd6b19babe41075900c96d253c0944db3308984609b816b1976bb54fac4aa7e",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/independent-verification-and-closure/SKILL.md"
+    },
+    {
+      "name": "intent-inference",
+      "title": "Intent Inference",
+      "category": "reasoning",
+      "sourceId": "library-intent-inference",
+      "sourceFile": "lib/skill-library/intent-inference.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "37dc2c4a1eb27200e208f007931943d0c480284f915e61010ed7863914fbbeb7",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/intent-inference/SKILL.md"
+    },
+    {
+      "name": "investigative-research",
+      "title": "Investigative Research",
+      "category": "verification",
+      "sourceId": "library-investigative-research",
+      "sourceFile": "lib/skill-library/investigative-research.md",
+      "sourceRevision": "strategic-research-20261225",
+      "sha256": "63ce973c486267510059a61cb98c311d0be0027f8c0909b99ed79dbbaa7ec72c",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/investigative-research/SKILL.md"
+    },
+    {
+      "name": "isolate-intermediate-steps",
+      "title": "Isolate Intermediate Steps",
+      "category": "verification",
+      "sourceId": "library-isolate-intermediate-steps",
+      "sourceFile": "lib/skill-library/isolate-intermediate-steps.md",
+      "sourceRevision": "isolate-intermediate-steps-20261229",
+      "sha256": "fb49d6836a1421d0fc2a2f2f4ef888ea1d0e7b3f36193bc960eecd11d45f243f",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/isolate-intermediate-steps/SKILL.md"
+    },
+    {
+      "name": "literature-review",
+      "title": "Compare findings across research studies",
+      "category": "analysis",
+      "sourceId": "library-literature-review",
+      "sourceFile": "lib/skill-library/literature-review.md",
+      "sourceRevision": "rea-curation-20261204",
+      "sha256": "3a29a45d970f469ea2c9f124825a71bcf1333b75aaf9de2d98cfaa75cb7891a5",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/literature-review/SKILL.md"
+    },
+    {
+      "name": "long-term-judgment",
+      "title": "Long-Term Judgment",
+      "category": "reasoning",
+      "sourceId": "library-long-term-judgment",
+      "sourceFile": "lib/skill-library/long-term-judgment.md",
+      "sourceRevision": "skill-allocation-20261125",
+      "sha256": "dfa9612941eacbd18c6ff088a23559766175cc71a20deb13eb09df9dbc17f10a",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/long-term-judgment/SKILL.md"
+    },
+    {
+      "name": "message-format-recovery",
+      "title": "Infer a message format for interoperability",
+      "category": "reasoning",
+      "sourceId": "library-message-format-recovery",
+      "sourceFile": "lib/skill-library/message-format-recovery.md",
+      "sourceRevision": "rea-curation-20261204",
+      "sha256": "022fc1bc16e3a0bddbd40b6f81fdc0789f143cc8443ef04ec79e3db4804873c6",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/message-format-recovery/SKILL.md"
+    },
+    {
+      "name": "modular-development",
+      "title": "Modular Development",
+      "category": "reasoning",
+      "sourceId": "library-modular-development",
+      "sourceFile": "lib/skill-library/modular-development.md",
+      "sourceRevision": "overnight-tool-guidance-20261130",
+      "sha256": "78b385182c13cb6d792981ef2e6c73fb30b36bbc22d14d875fc5146536dc1834",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/modular-development/SKILL.md"
+    },
+    {
+      "name": "open-textbook-html5",
+      "title": "Open-Access Interactive HTML5 Textbook Builder",
+      "category": "design",
+      "sourceId": "library-open-textbook-html5",
+      "sourceFile": "lib/skill-library/open-textbook-html5.md",
+      "sourceRevision": "open-textbook-html5-20261226",
+      "sha256": "aa63ad429d22d79076af1937da27b62d6b82cfb66ea907aa834385c171c37119",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/open-textbook-html5/SKILL.md"
+    },
+    {
+      "name": "package-recovery",
+      "title": "Recover a packaged application",
+      "category": "reasoning",
+      "sourceId": "library-package-recovery",
+      "sourceFile": "lib/skill-library/package-recovery.md",
+      "sourceRevision": "rea-curation-20261204",
+      "sha256": "8754132b16d52a27df59e55246e69b4cc28e7f531fcb2b21a2090dda7184e6b0",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/package-recovery/SKILL.md"
+    },
+    {
+      "name": "pdf-evidence",
+      "title": "Read a PDF for evidence",
+      "category": "documents",
+      "sourceId": "library-pdf-evidence",
+      "sourceFile": "lib/skill-library/pdf-evidence.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "231efb409da624b96199f9e52f682cb1d880869d30976560fddeb3a914a0432e",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/pdf-evidence/SKILL.md"
+    },
+    {
+      "name": "primary-authority-hierarchy",
+      "title": "Primary-Authority Hierarchy",
+      "category": "verification",
+      "sourceId": "library-primary-authority-hierarchy",
+      "sourceFile": "lib/skill-library/primary-authority-hierarchy.md",
+      "sourceRevision": "primary-authority-hierarchy-20261228",
+      "sha256": "678507f3251ce830ce3da9313b3f72824cc5d050999592110ddf914f35fd0002",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/primary-authority-hierarchy/SKILL.md"
+    },
+    {
+      "name": "probe-dont-mentally-simulate",
+      "title": "Probe, Don't Mentally Simulate",
+      "category": "verification",
+      "sourceId": "library-probe-dont-mentally-simulate",
+      "sourceFile": "lib/skill-library/probe-dont-mentally-simulate.md",
+      "sourceRevision": "probe-dont-mentally-simulate-20261228",
+      "sha256": "a9f76d5f10b2b4fce4feb9b3641e626216b67cc9ce327a9e5bd696310760ee24",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/probe-dont-mentally-simulate/SKILL.md"
+    },
+    {
+      "name": "problem-structure-before-execution",
+      "title": "Problem Structure Before Execution",
+      "category": "reasoning",
+      "sourceId": "library-problem-structure-before-execution",
+      "sourceFile": "lib/skill-library/problem-structure-before-execution.md",
+      "sourceRevision": "problem-structure-before-execution-20261229",
+      "sha256": "dd96d896b1fb29e0fbca1e85e4e54f29c47ea81f02266d5454048892d491032e",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/problem-structure-before-execution/SKILL.md"
+    },
+    {
+      "name": "programmatic-context-offloading",
+      "title": "Programmatic Context Offloading",
+      "category": "verification",
+      "sourceId": "library-programmatic-context-offloading",
+      "sourceFile": "lib/skill-library/programmatic-context-offloading.md",
+      "sourceRevision": "programmatic-context-offloading-20261225",
+      "sha256": "7ea4b7d6979471bf04b73f01d3748295724eaa147d696804b23cfdced77e8450",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/programmatic-context-offloading/SKILL.md"
+    },
+    {
+      "name": "project-handoff",
+      "title": "Prepare a project handoff",
+      "category": "writing",
+      "sourceId": "library-project-handoff",
+      "sourceFile": "lib/skill-library/project-handoff.md",
+      "sourceRevision": "overnight-tool-guidance-20261130",
+      "sha256": "69293b6dd88f9c2c1bef984d9b83a0e48487c4196cea443a6d66cedcc1964b99",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/project-handoff/SKILL.md"
+    },
+    {
+      "name": "public-source-brief",
+      "title": "Research a public question",
+      "category": "analysis",
+      "sourceId": "library-public-source-brief",
+      "sourceFile": "lib/skill-library/public-source-brief.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "e755df22323cadb341b9413f92ce00dcb648ba60fd7ffac4946f73745b00bc83",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/public-source-brief/SKILL.md"
+    },
+    {
+      "name": "reducing-cognitive-distortions",
+      "title": "Reducing Cognitive Distortions",
+      "category": "verification",
+      "sourceId": "library-reducing-cognitive-distortions",
+      "sourceFile": "lib/skill-library/reducing-cognitive-distortions.md",
+      "sourceRevision": "general-skills-20261225",
+      "sha256": "af56a1c251a45079f037680ead9ec3760230a3bf45cd7eb453de665662541dbb",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/reducing-cognitive-distortions/SKILL.md"
+    },
+    {
+      "name": "resilient-batch-and-eval-execution",
+      "title": "Resilient Batch and Evaluation Execution",
+      "category": "reasoning",
+      "sourceId": "library-resilient-batch-and-eval-execution",
+      "sourceFile": "lib/skill-library/resilient-batch-and-eval-execution.md",
+      "sourceRevision": "resilient-batch-and-eval-execution-20261228",
+      "sha256": "eb302a198cf61d3bbe0fb3deceede79c94718ae97800c255e3f946aed461c8a8",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/resilient-batch-and-eval-execution/SKILL.md"
+    },
+    {
+      "name": "reverse-outline-and-adversarial-analysis",
+      "title": "Reverse Outline and Adversarial Analysis",
+      "category": "analysis",
+      "sourceId": "library-reverse-outline-and-adversarial-analysis",
+      "sourceFile": "lib/skill-library/reverse-outline-and-adversarial-analysis.md",
+      "sourceRevision": "general-skills-20261225",
+      "sha256": "de4fdde47adaa80befbb742d93e1029935e9de500e9d629df3629a0f9f0d77de",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/reverse-outline-and-adversarial-analysis/SKILL.md"
+    },
+    {
+      "name": "review-feedback",
+      "title": "Evaluate code review feedback",
+      "category": "reasoning",
+      "sourceId": "library-review-feedback",
+      "sourceFile": "lib/skill-library/review-feedback.md",
+      "sourceRevision": "rea-curation-20261204",
+      "sha256": "3a3130ad75fffa918349b656c54119b3fe810157b30732c0a13b496305d247bf",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/review-feedback/SKILL.md"
+    },
+    {
+      "name": "scanned-document-translation",
+      "title": "Translate a scanned document",
+      "category": "documents",
+      "sourceId": "library-scanned-document-translation",
+      "sourceFile": "lib/skill-library/scanned-document-translation.md",
+      "sourceRevision": "rea-curation-20261204",
+      "sha256": "c0ab0e6ef01149866c60785d9a575d20c2a724aa6ea6a8eeb22f18fbef95680a",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/scanned-document-translation/SKILL.md"
+    },
+    {
+      "name": "simplest-complete-path",
+      "title": "Critical Path",
+      "category": "reasoning",
+      "sourceId": "library-simplest-complete-path",
+      "sourceFile": "lib/skill-library/simplest-complete-path.md",
+      "sourceRevision": "critical-path-20261227",
+      "sha256": "c56615a1eabfc4e884310619d2d0b2939cba7c837bca242548abe9a4210524bb",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/simplest-complete-path/SKILL.md"
+    },
+    {
+      "name": "software-debugging",
+      "title": "Diagnose a software bug",
+      "category": "verification",
+      "sourceId": "library-software-debugging",
+      "sourceFile": "lib/skill-library/software-debugging.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "ccc399433be8574655c73c702746176391bc3e2ad18aece6bd7b7bc6509cbb85",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/software-debugging/SKILL.md"
+    },
+    {
+      "name": "source-map",
+      "title": "Map an unfamiliar code path",
+      "category": "reasoning",
+      "sourceId": "library-source-map",
+      "sourceFile": "lib/skill-library/source-map.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "cc7beda9318c2f3fadc523a0b257032603c452f643af90d49624c6990e051b74",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/source-map/SKILL.md"
+    },
+    {
+      "name": "spreadsheet-inspection",
+      "title": "Inspect spreadsheet data",
+      "category": "documents",
+      "sourceId": "library-spreadsheet-inspection",
+      "sourceFile": "lib/skill-library/spreadsheet-inspection.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "3c2d2e49f4ce3ec60d5f3c19940a4ca919a57bed9d40e86c4cd29f2b1aa7182c",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/spreadsheet-inspection/SKILL.md"
+    },
+    {
+      "name": "steerability",
+      "title": "Steerability",
+      "category": "writing",
+      "sourceId": "library-steerability",
+      "sourceFile": "lib/skill-library/steerability.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "14175e53a410e98dfb816fd9c3dbd4f0f1da93a83e3bf27072b4a214648b2ed3",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/steerability/SKILL.md"
+    },
+    {
+      "name": "strategic-intelligence-assessment",
+      "title": "Strategic Intelligence Assessment",
+      "category": "analysis",
+      "sourceId": "library-strategic-intelligence-assessment",
+      "sourceFile": "lib/skill-library/strategic-intelligence-assessment.md",
+      "sourceRevision": "strategic-research-20261225",
+      "sha256": "056c258df6164d9e9155e18aa74c346adcece8fdda1aeecb6cdc06a157736b2e",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/strategic-intelligence-assessment/SKILL.md"
+    },
+    {
+      "name": "structured-analytic-techniques",
+      "title": "Structured Analytic Techniques",
+      "category": "analysis",
+      "sourceId": "builtin-structured-analysis",
+      "sourceFile": "lib/release-skills.mjs#builtin-structured-analysis",
+      "sourceRevision": "blackice-v3.0.28",
+      "sha256": "cdbc305e6861f91c19db5cef8f6e84cf359f2d7154701b9222fbe09c59f19c85",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/structured-analytic-techniques/SKILL.md"
+    },
+    {
+      "name": "substantive-completion-not-proxies",
+      "title": "Substantive Completion, Not Proxies",
+      "category": "verification",
+      "sourceId": "library-substantive-completion-not-proxies",
+      "sourceFile": "lib/skill-library/substantive-completion-not-proxies.md",
+      "sourceRevision": "substantive-completion-not-proxies-20261227",
+      "sha256": "7262c06d727a4a0498c79c40d386a2fbdb4f4415991d4ce756f29e6c20b4a344",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/substantive-completion-not-proxies/SKILL.md"
+    },
+    {
+      "name": "table-calculations",
+      "title": "Calculate from tables",
+      "category": "analysis",
+      "sourceId": "library-table-calculations",
+      "sourceFile": "lib/skill-library/table-calculations.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "da822d4c0eda30fab6c4a302ce29f9ee4e9a2e292d6ba7b856d46ab3fc631ed7",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/table-calculations/SKILL.md"
+    },
+    {
+      "name": "targeted-outreach",
+      "title": "Targeted Outreach",
+      "category": "analysis",
+      "sourceId": "library-targeted-outreach",
+      "sourceFile": "lib/skill-library/targeted-outreach.md",
+      "sourceRevision": "targeted-outreach-20261221",
+      "sha256": "bda6aa2f4c5d7720c5362cba16e0825d126fe24a84a839f1b3d3a81b5d9536f6",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/targeted-outreach/SKILL.md"
+    },
+    {
+      "name": "task-decomposition",
+      "title": "Task Decomposition",
+      "category": "reasoning",
+      "sourceId": "builtin-decomposition",
+      "sourceFile": "lib/release-skills.mjs#builtin-decomposition",
+      "sourceRevision": "blackice-v3.0.28",
+      "sha256": "63d909325445f1b08069c7148d6b9d6baa99c8e1bf1fce5075f39e56193289ab",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/task-decomposition/SKILL.md"
+    },
+    {
+      "name": "tiered-delegation-and-factual-audit",
+      "title": "Tiered Delegation and Factual Audit",
+      "category": "verification",
+      "sourceId": "library-tiered-delegation-and-factual-audit",
+      "sourceFile": "lib/skill-library/tiered-delegation-and-factual-audit.md",
+      "sourceRevision": "blackice-improvements-20261224",
+      "sha256": "2b50f125ce1c2e021312f253fa0576eb2c3af82c517ae885691f5b98e4b3aa10",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/tiered-delegation-and-factual-audit/SKILL.md"
+    },
+    {
+      "name": "unfamiliar-interactive-app",
+      "title": "Explore and Operate an Unfamiliar Interactive App",
+      "category": "reasoning",
+      "sourceId": "library-unfamiliar-interactive-app",
+      "sourceFile": "lib/skill-library/unfamiliar-interactive-app.md",
+      "sourceRevision": "unfamiliar-interactive-app-20261222",
+      "sha256": "2597efba74f643e049685cc02b13510bd94188632db7d8fbb9e9d7bd621d744d",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/unfamiliar-interactive-app/SKILL.md"
+    },
+    {
+      "name": "verify-a-working-slice",
+      "title": "Verify a Working Slice",
+      "category": "verification",
+      "sourceId": "library-verify-a-working-slice",
+      "sourceFile": "lib/skill-library/verify-a-working-slice.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "e5f38b75c9a7ee1da289db7bfe979f46de16608a8e6cdc243d607e202b792425",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/verify-a-working-slice/SKILL.md"
+    },
+    {
+      "name": "verify-state-not-signals",
+      "title": "Verify State, Not Signals",
+      "category": "verification",
+      "sourceId": "library-verify-state-not-signals",
+      "sourceFile": "lib/skill-library/verify-state-not-signals.md",
+      "sourceRevision": "verify-state-not-signals-20261229",
+      "sha256": "2690f3c8f02e83c9a9e604ef6e4e04048fc60d3e81bf535bfd7d1f456604f69c",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/verify-state-not-signals/SKILL.md"
+    },
+    {
+      "name": "visual-layout-review",
+      "title": "Review visual hierarchy and layout",
+      "category": "reasoning",
+      "sourceId": "library-visual-layout-review",
+      "sourceFile": "lib/skill-library/visual-layout-review.md",
+      "sourceRevision": "rea-curation-20261204",
+      "sha256": "3ba1915d5b80369880a05dc5c8c6925d4b6e9d69387b3cb0d14492b326f7fe6f",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/visual-layout-review/SKILL.md"
+    },
+    {
+      "name": "web-page-summary",
+      "title": "Summarize a web page",
+      "category": "reasoning",
+      "sourceId": "library-web-page-summary",
+      "sourceFile": "lib/skill-library/web-page-summary.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "6826a52457038d7370a2e6d1e4ee03141dcfe1df1541464fa63abe3f6145c24e",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/web-page-summary/SKILL.md"
+    },
+    {
+      "name": "what-makes-done",
+      "title": "What Makes Done",
+      "category": "reasoning",
+      "sourceId": "library-what-makes-done",
+      "sourceFile": "lib/skill-library/what-makes-done.md",
+      "sourceRevision": "agency-efficiency-20261125",
+      "sha256": "fe18ee6968310a61abb9ef36722c71baedd02539e17dfd90f267c00734bc88f8",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/what-makes-done/SKILL.md"
+    },
+    {
+      "name": "windows-node-no-focus-steal",
+      "title": "Windows Node No-Focus-Steal",
+      "category": "verification",
+      "sourceId": "library-windows-node-no-focus-steal",
+      "sourceFile": "lib/skill-library/windows-node-no-focus-steal.md",
+      "sourceRevision": "blackice-improvements-20261224",
+      "sha256": "778ca546b5d32505169ab7ec7cedf70462f8bcbd8b3b8c8d38f45c4a95dfc696",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/windows-node-no-focus-steal/SKILL.md"
+    },
+    {
+      "name": "word-review",
+      "title": "Review a Word document",
+      "category": "documents",
+      "sourceId": "library-word-review",
+      "sourceFile": "lib/skill-library/word-review.md",
+      "sourceRevision": "clarity-20261121",
+      "sha256": "1d92b5dc9416bfd2c2831cd4cafad22ea253455069383b10f9637abc8c95d678",
+      "entrypoint": "https://raw.githubusercontent.com/MoonlightClarity/blackice-skills/main/skills/word-review/SKILL.md"
+    }
+  ]
+}

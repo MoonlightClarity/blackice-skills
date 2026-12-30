@@ -1,0 +1,22 @@
+{
+  "name": "blackice-skills",
+  "description": "156 portable reasoning, verification, debugging, research, and first-principles Agent Skills exported from BLACKICE v3.0.28",
+  "version": "3.0.28",
+  "author": {
+    "name": "MoonlightClarity",
+    "url": "https://github.com/MoonlightClarity"
+  },
+  "homepage": "https://github.com/MoonlightClarity/BLACKICE",
+  "repository": "https://github.com/MoonlightClarity/blackice-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "skills",
+    "agent-skills",
+    "first-principles",
+    "verification",
+    "debugging",
+    "reasoning",
+    "research",
+    "blackice"
+  ]
+}

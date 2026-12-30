@@ -1,0 +1,18 @@
+{
+  "name": "blackice-skills",
+  "description": "Portable Agent Skills library from BLACKICE (reasoning, verification, debugging, research, engineering, and first-principles modules)",
+  "owner": {
+    "name": "MoonlightClarity"
+  },
+  "plugins": [
+    {
+      "name": "blackice-skills",
+      "description": "156 portable Agent Skills from BLACKICE v3.0.28",
+      "version": "3.0.28",
+      "source": "./",
+      "author": {
+        "name": "MoonlightClarity"
+      }
+    }
+  ]
+}
