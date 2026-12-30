@@ -7,11 +7,11 @@ description: >-
   and logged outer-boundary skips.
 license: Apache-2.0
 metadata:
-  version: "3.0.28"
+  version: "3.0.29"
   category: verification
   source_repo: https://github.com/MoonlightClarity/BLACKICE
-  blackice_version: "3.0.28"
-  blackice_commit: "0b0b5ddbb2faa7cfaeb861c5c0e7365dbf3ba710"
+  blackice_version: "3.0.29"
+  blackice_commit: "f1eca4e0764800b4683fb264650f01a8ae868232"
   source_id: "library-fail-visibly-no-silent-fallbacks"
   source_revision: "fail-visibly-no-silent-fallbacks-20261228"
 ---
@@ -58,4 +58,4 @@ A financial reconciliation or data pipeline fails to find a referenced ID due to
 
 ---
 
-*Originated in [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) v3.0.28 (`0b0b5ddbb2fa`, Apache-2.0).*
+*Originated in [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) v3.0.29 (`f1eca4e07648`, Apache-2.0).*

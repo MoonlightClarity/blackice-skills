@@ -7,8 +7,8 @@ Portable, model- and harness-agnostic [Agent Skills](https://agentskills.io/home
 | Field | Value |
 | :--- | :--- |
 | **Upstream Repository** | [MoonlightClarity/BLACKICE](https://github.com/MoonlightClarity/BLACKICE) |
-| **BLACKICE Version** | `v3.0.28` |
-| **Upstream Commit** | [`0b0b5ddbb2fa`](https://github.com/MoonlightClarity/BLACKICE/commit/0b0b5ddbb2faa7cfaeb861c5c0e7365dbf3ba710) (`2026-12-30T15:04:59-05:00`) |
+| **BLACKICE Version** | `v3.0.29` |
+| **Upstream Commit** | [`f1eca4e07648`](https://github.com/MoonlightClarity/BLACKICE/commit/f1eca4e0764800b4683fb264650f01a8ae868232) (`2026-12-30T15:27:43-05:00`) |
 | **Total Portable Skills** | **159** (78 general + 81 `fp-*` first-principles modules) |
 | **License** | [Apache-2.0](./LICENSE) |
 | **Machine-Readable Manifest** | [`PROVENANCE.json`](./PROVENANCE.json) & [`index.json`](./index.json) |

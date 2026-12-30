@@ -5,11 +5,11 @@ description: >-
   reader, purpose, and requested tone.
 license: Apache-2.0
 metadata:
-  version: "3.0.28"
+  version: "3.0.29"
   category: writing
   source_repo: https://github.com/MoonlightClarity/BLACKICE
-  blackice_version: "3.0.28"
-  blackice_commit: "0b0b5ddbb2faa7cfaeb861c5c0e7365dbf3ba710"
+  blackice_version: "3.0.29"
+  blackice_commit: "f1eca4e0764800b4683fb264650f01a8ae868232"
   source_id: "library-audience-draft"
   source_revision: "clarity-20261121"
 ---
@@ -28,4 +28,4 @@ Example: for a delayed delivery, state the new date, the reason the reader needs
 
 ---
 
-*Originated in [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) v3.0.28 (`0b0b5ddbb2fa`, Apache-2.0).*
+*Originated in [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) v3.0.29 (`f1eca4e07648`, Apache-2.0).*
